@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Docs."""
+"""Simple pagination of a dataset of popular baby names."""
 
 
 import csv
