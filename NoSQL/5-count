@@ -1,2 +1,3 @@
 // displays the number of documents in the collection school
-db.school.countDocuments({})
+// db.school.countDocuments({}) is a the new version to use
+db.school.count()
